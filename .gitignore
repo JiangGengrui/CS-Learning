@@ -1,0 +1,13 @@
+# Obsidian local state / plugins (plugin bundle is ~13MB and data.json may hold credentials)
+SZU-CS-KnowledgeBase/.obsidian/workspace.json
+SZU-CS-KnowledgeBase/.obsidian/workspace-mobile.json
+SZU-CS-KnowledgeBase/.obsidian/plugins/
+SZU-CS-KnowledgeBase/.obsidian/cache/
+
+# Temporary working files
+SZU-CS-KnowledgeBase/06-JavaStudy/temp_*.txt
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
